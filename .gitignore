@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.log
+.idea/
+.vscode/
+build/
+dist/
+*.spec.bak
+venv/
+.venv/
+shared/.DS_Store
+*.apk
+Thumbs.db

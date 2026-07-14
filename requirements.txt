@@ -1,0 +1,2 @@
+# 命令行服务（app.py / share_server）仅使用 Python 标准库，无需 pip install。
+# 图形启动器与打包 exe 另需：pip install -r requirements-launcher.txt

@@ -1,0 +1,5 @@
+# 仅用于「图形启动器 / 打包 exe」，与无依赖的 HTTP 服务分开安装：
+#   pip install -r requirements-launcher.txt
+pyinstaller>=6.0
+pystray>=0.19
+pillow>=10.0
